@@ -1,0 +1,67 @@
+C++
+Hello World
+#include <iostream>
+using namespace std;
+int main()
+{
+      std::cout << "Hello World";
+    return 0;
+}
+
+Larger Number & sum
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    cout<<"Hello World\n \n";
+cout<< "_______________________________\n \n ";
+    int x, y, sum ;
+  cout<< "Enter 1st Number :  ";
+  cin >> x ;
+  cout<< "Enter 2nd Number :   ";
+  cin >> y ;
+  if (x>y)
+  cout<<"larger is "<<x;
+  else if ( y > x )
+  cout<<"Larger is "<<y;
+  else 
+  cout<<"Both are Equal";
+  cout<< "\n \n _______________________________\n \n ";
+  sum=x+y ;
+  cout<<"Sum of both numbers is "<<sum;
+  cout<< "\n \n _______________________________\n \n ";
+ int a;
+ cout<<"Enter Roll No. : ";
+ cin>>a;
+ float b; 
+ cout<<"Enter Your CGPA : "; 
+ cin>>b;
+ bool isStudent;    
+ cout<<"Enter 1 if you are a Student otherwise 0";
+ cin>>isStudent;
+cout<<"Your Roll No is:"<<a<<"& CGPA is:"<<b;
+}
+CALCULATOR
+#include <iostream>
+using namespace std;
+
+int main() 
+{
+    int x, y , sum, difference, product, qoutient ;
+    cout<<"Enter 1st Number:";
+    cin>>x;
+    cout<<"Enter 2nd Number: " ;
+    cin>>y;
+    sum=x+y;
+    cout<<"Sum is :"<<sum; 
+    if(x>y)
+    difference=x-y;
+    else if(y>x)
+    difference=y-x;
+    cout<<"\nDifference is : "<<difference;
+    product=x*y;
+    cout<<"\nProduct is : "<<product ;
+    qoutient=x/y;
+    cout<<"\nQoutient is : "<<qoutient;
+}
